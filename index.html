@@ -60,7 +60,24 @@
 		}
 	}
 </style>
-
+		
+<style>	
+	.header_16 {
+		position: relative;
+	}
+	.header_16::before {
+		content: "";
+		position: absolute;
+		top: 0; left: 0; right: 0; bottom: 0;
+		background: rgba(0, 0, 0, 0.45);
+		z-index: 0;
+	}
+	.header_16 .container,
+	.header_16 nav {
+		position: relative;
+		z-index: 1;
+	}
+</style>
 <header class="pt-145 pb-115 header_16">
 
 	<!-- Header Menu 16 -->
