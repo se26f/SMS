@@ -3,29 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>SMS App - Payment</title>
+  <title>Select Payment Method</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { background: #111; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
     .phone { width: 100%; max-width: 420px; position: relative; }
     .screen { width: 100%; display: block; }
-    /* 透明点击区域，覆盖原图按钮 */
-    .hotspot {
-      position: absolute;
-      left: 5%;
-      right: 5%;
-      bottom: 4%;
-      height: 100px;
-      background: transparent;
-      cursor: pointer;
-      z-index: 10;
-    }
+    .hotspot { position: absolute; background: transparent; cursor: pointer; z-index: 10; }
+    .wechat { left: 8%; right: 8%; top: 42%; height: 70px; }
+    .octopus { left: 8%; right: 8%; top: 52%; height: 70px; }
+    .confirm { left: 8%; right: 8%; bottom: 5%; height: 80px; }
   </style>
 </head>
 <body>
   <div class="phone">
-    <img src="06_payment.jpg" class="screen" alt="Payment">
-    <a href="07_success.html" class="hotspot"></a>
+    <img src="06_payment.jpg" class="screen" alt="Select Payment">
+    <a href="wechat_pay.html" class="hotspot wechat" title="WeChat Pay"></a>
+    <a href="octopus_pay.html" class="hotspot octopus" title="Octopus"></a>
+    <a href="07_success.html" class="hotspot confirm" title="Confirm"></a>
   </div>
 </body>
 </html>
