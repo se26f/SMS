@@ -9,12 +9,13 @@
     body { background: #111; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
     .phone { width: 100%; max-width: 420px; position: relative; }
     .screen { width: 100%; display: block; }
+    /* 透明点击区域，覆盖原图按钮 */
     .hotspot {
       position: absolute;
-      left: 8%;
-      right: 8%;
-      bottom: 7%;
-      height: 80px;
+      left: 5%;
+      right: 5%;
+      bottom: 4%;
+      height: 100px;
       background: transparent;
       cursor: pointer;
       z-index: 10;

@@ -3,24 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>SMS App - Success / Unlock</title>
+  <title>SMS App - Unlock</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { background: #000; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+    body { background: #111; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
     .phone { width: 100%; max-width: 420px; position: relative; }
     .screen { width: 100%; display: block; }
-    .hotspot { position: absolute; left: 15%; right: 15%; bottom: 12%; height: 70px; background: transparent; cursor: pointer; }
-    .bottom-nav { position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; }
-    .bottom-nav a { display: inline-block; padding: 12px 30px; background: #fd79a8; color: #fff; text-decoration: none; border-radius: 30px; font-size: 15px; font-weight: 700; }
+    .hotspot {
+      position: absolute;
+      left: 10%;
+      right: 10%;
+      bottom: 6%;
+      height: 80px;
+      background: transparent;
+      cursor: pointer;
+      z-index: 10;
+    }
   </style>
 </head>
 <body>
   <div class="phone">
-    <img src="07_success.jpg" class="screen" alt="Success">
+    <img src="07_success.jpg" class="screen" alt="Unlock">
     <a href="01_login.html" class="hotspot"></a>
-    <div class="bottom-nav">
-      <a href="01_login.html">Unlock Locker / Done</a>
-    </div>
   </div>
 </body>
 </html>
